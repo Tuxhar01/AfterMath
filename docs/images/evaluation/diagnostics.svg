@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" role="img" aria-label="Diagnostic Agreement Across 10 Synthetic Profiles">
+  <rect width="900" height="490" rx="16" fill="#F8F8F3" stroke="#CBD8CE" stroke-width="1.5"/>
+  <rect x="0" y="0" width="900" height="6" rx="3" fill="#092B25"/>
+  <text x="36" y="42" font-family="Newsreader, Georgia, serif" font-size="24" font-weight="600" fill="#092B25">Diagnostic Agreement Across 10 Synthetic Profiles</text>
+  <text x="36" y="65" font-family="Manrope, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4B6158">60 sessions per profile (n = 600) validating grading, misconception corroboration &amp; missing-data rules</text>
+  <g transform="translate(590, 22)">
+    <rect width="274" height="26" rx="13" fill="#092B25"/>
+    <circle cx="15" cy="13" r="4" fill="#C4F56A"/>
+    <text x="27" y="17" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.2" font-weight="500" fill="#F8F8F3">Synthetic · not human data</text>
+  </g>
+  <line x1="36" y1="80" x2="864" y2="80" stroke="#CBD8CE" stroke-width="1"/>
+  
+    <text x="230" y="106" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#4B6158">Mean Baseline %</text>
+    <text x="415" y="106" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#4B6158">Mean Transfer %</text>
+    <text x="615" y="106" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#4B6158">Key Diagnostic Signal</text>
+      <text x="36" y="137" font-family="Manrope, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#102420">Correct conceptual</text>
+      <rect x="230" y="125" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="230" y="125" width="145" height="16" rx="4" fill="#C76835"/>
+      <text x="381" y="137" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">100%</text>
+      <rect x="415" y="125" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="415" y="125" width="145" height="16" rx="4" fill="#066654"/>
+      <text x="566" y="137" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">100%</text>
+      <text x="615" y="137" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.3" fill="#092B25">0 false-positive misconceptions</text>
+      <text x="36" y="170" font-family="Manrope, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#102420">Consistently high</text>
+      <rect x="230" y="158" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="230" y="158" width="145" height="16" rx="4" fill="#C76835"/>
+      <text x="381" y="170" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">100%</text>
+      <rect x="415" y="158" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="415" y="158" width="145" height="16" rx="4" fill="#066654"/>
+      <text x="566" y="170" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">100%</text>
+      <text x="615" y="170" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.3" fill="#092B25">0 false-positive misconceptions</text>
+      <text x="36" y="203" font-family="Manrope, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#102420">Underconfident correct</text>
+      <rect x="230" y="191" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="230" y="191" width="145" height="16" rx="4" fill="#C76835"/>
+      <text x="381" y="203" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">100%</text>
+      <rect x="415" y="191" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="415" y="191" width="145" height="16" rx="4" fill="#066654"/>
+      <text x="566" y="203" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">100%</text>
+      <text x="615" y="203" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.3" fill="#092B25">0 false-positive misconceptions</text>
+      <text x="36" y="236" font-family="Manrope, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#102420">Improves after repair</text>
+      <rect x="230" y="224" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="230" y="224" width="0" height="16" rx="4" fill="#C76835"/>
+      <text x="381" y="236" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">0%</text>
+      <rect x="415" y="224" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="415" y="224" width="145" height="16" rx="4" fill="#066654"/>
+      <text x="566" y="236" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">100%</text>
+      <text x="615" y="236" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.3" fill="#092B25">+100.0 pts gain · 60/60 delayed</text>
+      <text x="36" y="269" font-family="Manrope, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#102420">Right ans / wrong reason</text>
+      <rect x="230" y="257" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="230" y="257" width="0" height="16" rx="4" fill="#C76835"/>
+      <text x="381" y="269" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">0%</text>
+      <rect x="415" y="257" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="415" y="257" width="0" height="16" rx="4" fill="#066654"/>
+      <text x="566" y="269" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">0%</text>
+      <text x="615" y="269" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.3" fill="#092B25">288 RAWR flags · 72 confirmed</text>
+      <text x="36" y="302" font-family="Manrope, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#102420">Overconfident incorrect</text>
+      <rect x="230" y="290" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="230" y="290" width="0" height="16" rx="4" fill="#C76835"/>
+      <text x="381" y="302" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">0%</text>
+      <rect x="415" y="290" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="415" y="290" width="0" height="16" rx="4" fill="#066654"/>
+      <text x="566" y="302" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">0%</text>
+      <text x="615" y="302" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.3" fill="#092B25">288 HC errs · 72 confirmed</text>
+      <text x="36" y="335" font-family="Manrope, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#102420">Persistent misconception</text>
+      <rect x="230" y="323" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="230" y="323" width="0" height="16" rx="4" fill="#C76835"/>
+      <text x="381" y="335" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">0%</text>
+      <rect x="415" y="323" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="415" y="323" width="0" height="16" rx="4" fill="#066654"/>
+      <text x="566" y="335" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">0%</text>
+      <text x="615" y="335" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.3" fill="#092B25">72 corroborated misconceptions</text>
+      <text x="36" y="368" font-family="Manrope, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#102420">Repeated mistake</text>
+      <rect x="230" y="356" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="230" y="356" width="0" height="16" rx="4" fill="#C76835"/>
+      <text x="381" y="368" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">0%</text>
+      <rect x="415" y="356" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="415" y="356" width="0" height="16" rx="4" fill="#066654"/>
+      <text x="566" y="368" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">0%</text>
+      <text x="615" y="368" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.3" fill="#092B25">72 corroborated misconceptions</text>
+      <text x="36" y="401" font-family="Manrope, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#102420">Random guessing</text>
+      <rect x="230" y="389" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="230" y="389" width="16" height="16" rx="4" fill="#C76835"/>
+      <text x="381" y="401" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">11%</text>
+      <rect x="415" y="389" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      <rect x="415" y="389" width="8" height="16" rx="4" fill="#066654"/>
+      <text x="566" y="401" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">5%</text>
+      <text x="615" y="401" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.3" fill="#092B25">50 RAWR · 59 confirmed</text>
+      <text x="36" y="434" font-family="Manrope, system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#102420">Incomplete / abandoned</text>
+      <rect x="230" y="422" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      
+      <text x="381" y="434" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">N/A</text>
+      <rect x="415" y="422" width="145" height="16" rx="4" fill="#E5EEE7"/>
+      
+      <text x="566" y="434" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" fill="#102420">N/A</text>
+      <text x="615" y="434" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.3" fill="#092B25">60 missing · paired gain withheld (null)</text>
+  <text x="36" y="472" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10" fill="#4B6158">Aftermath · ConstructEd 2026 · Seed 20261227 · Real human pilot: N = 0</text>
+</svg>

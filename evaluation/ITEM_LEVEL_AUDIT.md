@@ -2,7 +2,7 @@
 
 > **Important:** Automated & independent programmatic arithmetic verification only. Does **not** substitute for independent human educator blind review ([BLIND_REVIEW.md](BLIND_REVIEW.md)). **Strict production freeze honored.**
 
-Summary: **57 / 57 items mathematically exact · 0 answer-key errors · 0 numeric placeholder leaks · 53 PASS · 4 WARN (wording / surface-number reuse, zero math errors) · 0 FAIL.**
+Summary: **57 / 57 items mathematically exact · 0 answer-key errors · 0 numeric placeholder leaks · 57 PASS · 0 WARN · 0 FAIL (Phase 14.2 resolved all 4 prior WARNs).**
 
 ## First Salary (15 items — `src/content/salaryContent.ts`)
 | ID | Concept | Form | Key | Independently Derived | Math | Reason | Distractors | Ambiguity | Leak | Verdict | Note |
@@ -16,12 +16,12 @@ Summary: **57 / 57 items mathematically exact · 0 answer-key errors · 0 numeri
 | `sal-b-tot-2` | `equal_horizon_total` | B | `48` | 6×8 = 48 | OK | `r_mult` | Valid | None | None | **PASS** | Exact |
 | `sal-b-tim-1` | `timing_minimum` | B | `3` | 16−13 = 3 (before +9) | OK | `r_min` | Valid | None | None | **PASS** | Exact |
 | `sal-b-tim-2` | `timing_minimum` | B | `11` | 50−39 = 11 (before +20) | OK | `r_min` | Valid | None | None | **PASS** | Exact |
-| `sal-b-app-1` | `timing_minimum` | B (app) | `Plan B (12 today, 12 after Thursday)` | 30−12 = 18 ≥ 10; A leaves 6 | OK | `r_constraint` | Valid | None | None | **WARN** | Shares 30/24/12/10 surface numbers with A |
+| `sal-b-app-1` | `timing_minimum` | B (app) | `Plan B (16 today, 16 after Thursday)` | 40−16 = 24 ≥ 14; A leaves 8 | OK | `r_constraint` | Valid | None | None | **PASS** | Distinct quantities (40/32/16/14) |
 | `sal-c-tot-1` | `equal_horizon_total` | C | `126` | 9×14 = 126 | OK | `r_mult` | Valid | None | None | **PASS** | Exact |
 | `sal-c-tot-2` | `equal_horizon_total` | C | `56` | 8×7 = 56 | OK | `r_mult` | Valid | None | None | **PASS** | Exact |
 | `sal-c-tim-1` | `timing_minimum` | C | `4` | 18−14 = 4 (before +8) | OK | `r_min` | Valid | None | None | **PASS** | Exact |
 | `sal-c-tim-2` | `timing_minimum` | C | `13` | 60−47 = 13 (before +18) | OK | `r_min` | Valid | None | None | **PASS** | Exact |
-| `sal-c-app-1` | `timing_minimum` | C (app) | `12 today, 12 after Thursday` | 30−12 = 18 ≥ 10 | OK | `r_constraint` | Valid | None | None | **WARN** | Shares 30/24/12/10 numbers with A/B (delayed recall risk) |
+| `sal-c-app-1` | `timing_minimum` | C (app) | `11 today, 11 after Thursday` | 28−11 = 17 ≥ 9; 22 today leaves 6 | OK | `r_constraint` | Valid | None | None | **PASS** | Distinct quantities (28/22/11/9) |
 
 ## Campus Water (9 items — `additionalLabsContent.ts`, `additionalItems.ts`)
 | ID | Concept | Form | Key | Independently Derived | Math | Reason | Distractors | Ambiguity | Leak | Verdict | Note |
@@ -29,7 +29,7 @@ Summary: **57 / 57 items mathematically exact · 0 answer-key errors · 0 numeri
 | `wat-a-1` | `stock_flow` | A | `300` | min(350+120,400)−100 = 300 | OK | `r_cap` | Valid | None | None | **PASS** | Exact |
 | `wat-a-2` | `stock_flow` | A | `140` | min(180+50,200)−60 = 140 | OK | `r_cap` | Valid | None | None | **PASS** | Exact |
 | `wat-a-app-1` | `stock_flow` | A (app) | `0` | min(350+200,500)−min(300+200,500)=0 | OK | `r_cap` | Valid | None | None | **PASS** | Strong transfer |
-| `wat-b-1` | `stock_flow` | B | `350` | min(440+110,500)−150 = 350 | OK | `r_cap` | Valid | Low | None | **WARN** | `"L battery buffer"` phrasing slightly awkward; math exact |
+| `wat-b-1` | `stock_flow` | B | `350` | min(440+110,500)−150 = 350 L | OK | `r_cap` | Valid | None | None | **PASS** | Consistent `L` units (rooftop tank) |
 | `wat-b-2` | `stock_flow` | B | `75` | min(90+30,100)−25 = 75 | OK | `r_cap` | Valid | None | None | **PASS** | Exact |
 | `wat-b-app-1` | `stock_flow` | B (app) | `Irrigate 100 L now` | Now: 600; Wait: 500 | OK | `r_cap` | Valid | None | None | **PASS** | Strong transfer |
 | `wat-c-1` | `stock_flow` | C | `220` | min(260+90,300)−80 = 220 | OK | `r_cap` | Valid | None | None | **PASS** | Exact |
@@ -46,7 +46,7 @@ Summary: **57 / 57 items mathematically exact · 0 answer-key errors · 0 numeri
 | `new-b-2` | `base_rate` | B | `20` | 36/(36+144) = 20% | OK | `r_prec` | Valid | None | None | **PASS** | Exact |
 | `new-b-app-1` | `base_rate` | B (app) | `Queue 2 (30 false found)` | Q2:30 vs Q1:15 per 60 | OK | `r_prec` | Valid | None | None | **PASS** | Strong transfer |
 | `new-c-1` | `base_rate` | C | `30` | 45/(45+105) = 30% | OK | `r_prec` | Valid | None | None | **PASS** | Exact |
-| `new-c-2` | `base_rate` | C | `25` | 50/(50+150) = 25% | OK | `r_prec` | Valid | Low | None | **WARN** | Recall distractor rounds 83.33% → `83` (key `25` exact) |
+| `new-c-2` | `base_rate` | C | `25` | 45/(45+135) = 25% exact (recall 45/50 = 90% exact) | OK | `r_prec` | Valid | None | None | **PASS** | Exact integer recall distractor |
 | `new-c-app-1` | `base_rate` | C (app) | `Screen B (25 true cases)` | B:25 vs A:10 per 50 | OK | `r_prec` | Valid | None | None | **PASS** | Strong transfer |
 
 ## Print Shop / Business (9 items — `additionalLabsContent.ts`, `additionalItems.ts`)
