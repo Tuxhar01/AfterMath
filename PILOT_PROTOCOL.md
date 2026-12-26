@@ -1,6 +1,6 @@
 # Aftermath · Student Pilot Protocol (ConstructEd 2026)
 
-Derived directly from [brief/QA.md](file:///C:/Users/Tushar%20Kumar/Desktop/Aftermath/brief/QA.md). **No participant data has been collected yet.**
+Derived directly from [brief/QA.md](brief/QA.md). **No participant data has been collected yet.**
 
 ## Ethical Guardrails
 - Recruit adult student volunteers with informed permission.
@@ -19,7 +19,7 @@ Derived directly from [brief/QA.md](file:///C:/Users/Tushar%20Kumar/Desktop/Afte
 7. Flag any outside help, skipped blocks, or technical issues in `missing_reason`.
 
 ## Analysis
-Export rows matching [brief/pilot.csv](file:///C:/Users/Tushar%20Kumar/Desktop/Aftermath/brief/pilot.csv) and run:
+Export rows matching [brief/pilot.csv](brief/pilot.csv) and run:
 ```bash
 node scripts/evaluate-pilot.mjs path/to/private-pilot.csv
 ```
