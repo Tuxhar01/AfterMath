@@ -1,0 +1,355 @@
+/* ─── Phase 11D · Premium Causality Motion System ────────────────────────── */
+/* GPU-friendly CSS/SVG transitions + 2.5D hero depth. Full reduced-motion. */
+
+:root {
+  --motion-micro: 180ms;
+  --motion-panel: 320ms;
+  --motion-viz: 560ms;
+  --motion-cinema: 1100ms;
+  --motion-ease: cubic-bezier(0.2, 0.72, 0.18, 1);
+  --motion-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Smooth page entrance on route change */
+.ws-main,
+.lp-hero-grid {
+  animation: am-enter 420ms var(--motion-ease-out) both;
+}
+
+@keyframes am-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Masked hero typography entrance (non-blocking, instant readable fallback) */
+.lp-hero-kicker {
+  animation: am-mask-rise 520ms var(--motion-ease-out) both;
+}
+
+.lp-hero-title {
+  animation: am-mask-rise 680ms var(--motion-ease-out) 60ms both;
+}
+
+.lp-hero-copy {
+  animation: am-mask-rise 720ms var(--motion-ease-out) 120ms both;
+}
+
+@keyframes am-mask-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Subtle 2.5D hero perspective plane (desktop pointer-reactive) */
+.lp-hero-depth-wrap {
+  position: relative;
+  perspective: 1200px;
+  transform-style: preserve-3d;
+}
+
+.lp-hero-depth-plane {
+  position: relative;
+  transition: transform 280ms var(--motion-ease-out);
+  transform-style: preserve-3d;
+}
+
+/* Hero timeline layered background grid plane */
+.lp-hero-grid-bg {
+  transform: translateZ(-12px);
+  opacity: 0.9;
+}
+
+/* Animated April shockwave ring in hero SVG */
+@keyframes am-shockwave {
+  0% {
+    r: 6;
+    opacity: 0.85;
+    stroke-width: 2.5;
+  }
+  100% {
+    r: 34;
+    opacity: 0;
+    stroke-width: 0.8;
+  }
+}
+
+.lp-shockwave-ring {
+  fill: none;
+  stroke: #f29d6d;
+  animation: am-shockwave 1.6s var(--motion-ease-out) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Subtle luminous node pulse */
+@keyframes am-node-halo {
+  0%, 100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.lp-node-halo {
+  animation: am-node-halo 2.2s ease-in-out infinite;
+}
+
+/* Smooth path draw on arrival for hero SVG lines */
+.lp-path-active {
+  transition: d 380ms var(--motion-ease), opacity 280ms var(--motion-ease);
+}
+
+/* Scroll story card inner transition */
+.lp-story-card-inner {
+  animation: am-story-swap 380ms var(--motion-ease-out) both;
+}
+
+@keyframes am-story-swap {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Decision node pulse for active timeline markers */
+.ws-stage-btn--current .ws-stage-num {
+  position: relative;
+}
+
+/* Domain visual causal transitions (water level, energy bars, SVG paths) */
+svg rect,
+svg path,
+svg line,
+svg circle {
+  transition:
+    y var(--motion-viz) var(--motion-ease),
+    height var(--motion-viz) var(--motion-ease),
+    cx 360ms var(--motion-ease),
+    cy 360ms var(--motion-ease),
+    opacity 260ms var(--motion-ease);
+}
+
+/* Receipt line stagger reveal */
+.receipt-line {
+  animation: am-enter 300ms var(--motion-ease-out) both;
+}
+
+/* Interactive 3D Isometric Scene Frame */
+.scene3d-shell {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: linear-gradient(160deg, #f3f6f1 0%, #e6eee7 100%);
+  border: 1px solid var(--rule-soft);
+}
+
+.scene3d-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.scene3d-caption {
+  position: absolute;
+  left: 10px;
+  bottom: 8px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.03em;
+  color: #365049;
+  background: rgba(248, 248, 243, 0.86);
+  padding: 2px 7px;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.scene3d-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 30px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--rule);
+  background: var(--paper-elevated);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  cursor: pointer;
+  transition: background var(--motion-micro) var(--motion-ease), border-color var(--motion-micro) var(--motion-ease);
+}
+
+.scene3d-toggle:hover {
+  border-color: var(--pine);
+}
+
+.scene3d-toggle[aria-pressed='true'] {
+  background: var(--pine);
+  border-color: var(--pine);
+  color: #f8f8f3;
+}
+
+@media (max-width: 640px) {
+  .scene3d-shell {
+    height: 184px;
+  }
+}
+
+/* Level Progression Strip */
+.lvl-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 18px 0 24px;
+}
+
+.lvl-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--rule);
+  background: var(--paper-elevated);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  min-height: 88px;
+  transition: border-color var(--motion-micro) var(--motion-ease),
+    background var(--motion-micro) var(--motion-ease),
+    transform var(--motion-micro) var(--motion-ease);
+}
+
+.lvl-card:hover {
+  border-color: var(--pine);
+  transform: translateY(-1px);
+}
+
+.lvl-card--active {
+  background: var(--pine);
+  border-color: var(--pine);
+  color: #f8f8f3;
+}
+
+.lvl-card--active .lvl-card-desc {
+  color: #bdd0c9;
+}
+
+.lvl-card--active .lvl-card-code {
+  color: var(--action);
+}
+
+.lvl-card-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lvl-card-code {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.lvl-card-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.lvl-card-desc {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.lvl-badge-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--rule-soft);
+}
+
+@media (max-width: 820px) {
+  .lvl-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 420px) {
+  .lvl-strip {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ws-main,
+  .lp-hero-grid,
+  .lp-hero-kicker,
+  .lp-hero-title,
+  .lp-hero-copy,
+  .lp-story-card-inner,
+  .lp-shockwave-ring,
+  .lp-node-halo,
+  .receipt-line,
+  .lp-hero-depth-plane,
+  svg rect,
+  svg path,
+  svg line,
+  svg circle,
+  .lvl-card {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+[data-reduced-motion='true'] .ws-main,
+[data-reduced-motion='true'] .lp-hero-grid,
+[data-reduced-motion='true'] .lp-hero-kicker,
+[data-reduced-motion='true'] .lp-hero-title,
+[data-reduced-motion='true'] .lp-hero-copy,
+[data-reduced-motion='true'] .lp-story-card-inner,
+[data-reduced-motion='true'] .lp-shockwave-ring,
+[data-reduced-motion='true'] .lp-node-halo,
+[data-reduced-motion='true'] .receipt-line,
+[data-reduced-motion='true'] .lp-hero-depth-plane,
+[data-reduced-motion='true'] svg rect,
+[data-reduced-motion='true'] svg path,
+[data-reduced-motion='true'] svg line,
+[data-reduced-motion='true'] svg circle,
+[data-reduced-motion='true'] .lvl-card {
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+}

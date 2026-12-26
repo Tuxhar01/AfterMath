@@ -1,0 +1,61 @@
+:root {
+  --paper: #f8f8f3;
+  --paper-elevated: #ffffff;
+  --ink: #102420;
+  --pine: #092b25;
+  --pine-mid: #0e3a32;
+  --muted: #425953;
+  --panel: #e5eee7;
+  --rule: #c2cec6;
+  --rule-soft: #dae4dd;
+  --action: #c4f56a;
+  --action-hover: #d2f984;
+  --action-ink: #092b25;
+  --a: #066654;
+  --b: #b34d1d;
+  --gap: #f5e9e0;
+  --focus: #184ec8;
+
+  --font-display: 'Newsreader', Georgia, serif;
+  --font-ui: 'Manrope', Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius: 12px;
+  --radius-sm: 6px;
+  --space: 4px;
+  --shell: 1280px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+[data-text-size='large'] {
+  font-size: 115%;
+}
+
+[data-high-contrast='true'] {
+  --paper: #ffffff;
+  --paper-elevated: #fbfcfb;
+  --ink: #07120f;
+  --muted: #20342e;
+  --rule: #4e635b;
+  --panel: #ddeae0;
+  --a: #044c3f;
+  --b: #8a2c12;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+[data-reduced-motion='true'] *,
+[data-reduced-motion='true'] *::before,
+[data-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+}

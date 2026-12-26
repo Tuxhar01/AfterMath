@@ -1,0 +1,44 @@
+# Dependencies & builds
+node_modules/
+dist/
+.vite/
+.vercel/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Raw participant data (keep private outside git)
+evaluation/*private*
+evaluation/*raw*
+*pilot-data*
+*.local.csv
+
+# Test artifacts, traces & bulk screenshots
+playwright-report/
+test-results/
+evidence/
+coverage/
+scratch/
+*.log
+
+# Local archives & redundant asset folders
+Aftermath_Rewind/
+Aftermath_Rewind.zip
+
+# Internal development & phase audit docs
+AUDIT.md
+PHASE*_AUDIT.md
+PHASE*_DESIGN.md
+PLAN.md
+STATUS.md
+SUBMISSION.md
+START_HERE.md
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

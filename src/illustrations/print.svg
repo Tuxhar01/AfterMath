@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 880 480" role="img" aria-labelledby="print-title" stroke="#092b25" stroke-linejoin="round" stroke-linecap="round">
+<title id="print-title">Campus Live posters and a printing press</title>
+<defs>
+<pattern id="print-dots" width="6" height="6" patternUnits="userSpaceOnUse" stroke="none" fill="#092b25">
+<circle cx="1.5" cy="1.5" r="1.1"/>
+<circle cx="4.5" cy="4.5" r="1.1"/>
+</pattern>
+<pattern id="print-light" width="6" height="6" patternUnits="userSpaceOnUse" stroke="none" fill="#faf9f0">
+<circle cx="1.5" cy="1.5" r="1.1"/>
+<circle cx="4.5" cy="4.5" r="1.1"/>
+</pattern>
+<g id="print-flyer" transform="">
+<rect x="0" y="0" width="264" height="356" rx="0" fill="#c6fa58" stroke-width="4"/>
+<g transform="translate(20 20)">
+<circle cx="0" cy="0" r="6" fill="none" stroke-width="2"/>
+<path d="M-10 0H10M0 -10V10" fill="none" stroke="#092b25" stroke-width="2" />
+</g>
+<g transform="translate(244 20)">
+<circle cx="0" cy="0" r="6" fill="none" stroke-width="2"/>
+<path d="M-10 0H10M0 -10V10" fill="none" stroke="#092b25" stroke-width="2" />
+</g>
+<g transform="translate(20 336)">
+<circle cx="0" cy="0" r="6" fill="none" stroke-width="2"/>
+<path d="M-10 0H10M0 -10V10" fill="none" stroke="#092b25" stroke-width="2" />
+</g>
+<g transform="translate(244 336)">
+<circle cx="0" cy="0" r="6" fill="none" stroke-width="2"/>
+<path d="M-10 0H10M0 -10V10" fill="none" stroke="#092b25" stroke-width="2" />
+</g>
+<g transform="translate(19 0) scale(.535 1)">
+<text  x="211" y="92" text-anchor="middle" fill="#092b25" stroke="none" font-family="Arial,sans-serif" font-size="82" font-weight="700">CAMPUS</text>
+<text  x="173" y="176" text-anchor="middle" fill="#092b25" stroke="none" font-family="Arial,sans-serif" font-size="105" font-weight="700">LIVE</text>
+</g>
+<path d="M0 197c83 -76 161 73 264 -6v34c-99 76 -181 -70 -264 6Z" fill="#092b25" stroke="#092b25" stroke-width="0" />
+<path d="M0 248c83 -76 161 73 264 -6v34c-99 76 -181 -70 -264 6Z" fill="url(#print-dots)" stroke="#092b25" stroke-width="0" />
+<path d="M0 299c83 -76 161 73 264 -6v34c-99 76 -181 -70 -264 6Z" fill="#092b25" stroke="#092b25" stroke-width="0" />
+</g>
+</defs>
+<path d="M0 290C350 505 534 -12 880 33V119C525 90 384 561 0 370Z" fill="#092b25" stroke="#092b25" stroke-width="0" />
+<path d="M0 385C400 570 545 120 880 128V153C538 146 397 601 0 410Z" fill="url(#print-dots)" stroke="#092b25" stroke-width="0" />
+<g id="print-poster-1" transform="translate(132 78) rotate(-18 132 300)">
+<use xlink:href="#print-flyer" x="0" y="0"/>
+</g>
+<g id="print-poster-2" transform="translate(171 60) rotate(-8 132 300)">
+<use xlink:href="#print-flyer" x="0" y="0"/>
+</g>
+<g id="print-poster-3" transform="translate(210 42) rotate(2 132 300)">
+<use xlink:href="#print-flyer" x="0" y="0"/>
+</g>
+<g id="print-poster-4" transform="translate(249 24) rotate(12 132 300)">
+<use xlink:href="#print-flyer" x="0" y="0"/>
+</g>
+<g id="print-press" transform="">
+<path d="M566 372L659 302H824V347L746 419H566Z" fill="#092b25" stroke="#092b25" stroke-width="3" />
+<path d="M566 372L659 302H824L746 375Z" fill="#faf9f0" stroke="#092b25" stroke-width="3" />
+<g id="print-sheet" transform="">
+<path d="M612 354L683 303H795L729 358Z" fill="#c6fa58" stroke="#092b25" stroke-width="3" />
+<path d="M646 330Q693 311 757 340" fill="none" stroke="#092b25" stroke-width="11" />
+</g>
+<path d="M639 345V267Q639 224 680 224H773Q809 224 809 265V343H782V277H665V345Z" fill="url(#print-dots)" stroke="#092b25" stroke-width="3" />
+<g id="print-roller" transform="">
+<rect x="637" y="225" width="167" height="69" rx="34" fill="#c6fa58" stroke-width="4"/>
+<rect x="646" y="263" width="144" height="28" rx="13" fill="url(#print-dots)" stroke-width="0"/>
+<rect x="764" y="225" width="42" height="69" rx="24" fill="#092b25" stroke-width="0"/>
+<rect x="788" y="251" width="76" height="19" rx="7" fill="#092b25" stroke-width="3"/>
+<rect x="794" y="255" width="65" height="7" rx="0" fill="url(#print-light)" stroke-width="0"/>
+</g>
+</g>
+<circle cx="624" cy="449" r="20" fill="#ff7959" stroke-width="0"/>
+<circle cx="690" cy="449" r="20" fill="#c6fa58" stroke-width="0"/>
+<circle cx="756" cy="449" r="20" fill="#35c9b9" stroke-width="0"/>
+<rect x="631" y="68" width="204" height="40" rx="0" fill="#c6fa58" stroke-width="0"/>
+<text  x="733" y="96" text-anchor="middle" fill="#092b25" stroke="none" font-family="monospace" font-size="24" font-weight="700">₹6 to print</text>
+<rect x="631" y="124" width="204" height="40" rx="0" fill="#c6fa58" stroke-width="0"/>
+<text  x="733" y="152" text-anchor="middle" fill="#092b25" stroke="none" font-family="monospace" font-size="24" font-weight="700">₹10 to sell</text>
+</svg>

@@ -1,0 +1,170 @@
+import { z } from 'zod';
+import { APPROVED_ANALOGIES, APPROVED_QUESTIONS } from '../src/content/explanations';
+
+const explainRequestSchema = z
+  .object({
+    labId: z.enum(['salary', 'water', 'news', 'business', 'energy']),
+    contentVersion: z.enum(['1.0.0']),
+    conceptId: z.enum([
+      'equal_horizon_total',
+      'timing_minimum',
+      'stock_flow',
+      'base_rate',
+      'contribution_margin',
+      'peak_vs_total',
+    ]),
+    errorCode: z.string().min(1).max(64),
+    locale: z.literal('en'),
+  })
+  .strict();
+
+export interface ExplainResponsePayload {
+  analogyId: string;
+  questionId: string;
+  source: 'assisted' | 'authored';
+}
+
+const rateBuckets = new Map<string, { count: number; resetAt: number }>();
+
+function checkRateLimit(clientKey: string, limit = 30, windowMs = 60_000): boolean {
+  const now = Date.now();
+  const bucket = rateBuckets.get(clientKey);
+  if (!bucket || now > bucket.resetAt) {
+    rateBuckets.set(clientKey, { count: 1, resetAt: now + windowMs });
+    return true;
+  }
+  if (bucket.count >= limit) return false;
+  bucket.count++;
+  return true;
+}
+
+export function selectAuthoredById(conceptId: string): ExplainResponsePayload {
+  const analogy =
+    APPROVED_ANALOGIES.find((a) => a.conceptId === conceptId) ?? APPROVED_ANALOGIES[0]!;
+  const question =
+    APPROVED_QUESTIONS.find((q) => q.conceptId === conceptId) ?? APPROVED_QUESTIONS[0]!;
+  return {
+    analogyId: analogy.id,
+    questionId: question.id,
+    source: 'authored',
+  };
+}
+
+const modelSelectionSchema = z
+  .object({
+    analogyId: z.string(),
+    questionId: z.string(),
+  })
+  .strict();
+
+/**
+ * Validates and handles POST /api/explain requests.
+ * - Never sends learner identity, free text, or raw session data to any model.
+ * - Model may ONLY choose pre-approved analogy/question IDs for the requested concept.
+ * - Returns source: 'assisted' ONLY when a live model responded with valid concept-scoped IDs.
+ * - Any missing key, disabled flag, timeout (>3s), HTTP error, or invalid ID returns authored fallback immediately.
+ */
+export async function handleExplainRequest(
+  body: unknown,
+  clientKey = 'local',
+  env: Record<string, string | undefined> = typeof process !== 'undefined' ? process.env : {},
+  fetchImpl: typeof fetch = fetch
+): Promise<{ status: number; payload: ExplainResponsePayload | { error: string } }> {
+  if (!checkRateLimit(clientKey)) {
+    return { status: 429, payload: { error: 'Rate limit exceeded' } };
+  }
+
+  const parsed = explainRequestSchema.safeParse(body);
+  if (!parsed.success) {
+    return { status: 400, payload: { error: 'Invalid request payload' } };
+  }
+
+  const { conceptId, errorCode } = parsed.data;
+  const fallback = selectAuthoredById(conceptId);
+
+  const enabled = env.EXPLAIN_ENABLED === 'true';
+  const apiKey = env.MODEL_API_KEY?.trim();
+  const modelName = env.MODEL_NAME?.trim() || 'gpt-4o-mini';
+  const endpoint = env.MODEL_API_URL?.trim() || 'https://api.openai.com/v1/chat/completions';
+
+  if (!enabled || !apiKey) {
+    return { status: 200, payload: fallback };
+  }
+
+  const validAnalogies = APPROVED_ANALOGIES.filter((a) => a.conceptId === conceptId);
+  const validQuestions = APPROVED_QUESTIONS.filter((q) => q.conceptId === conceptId);
+  if (validAnalogies.length === 0 || validQuestions.length === 0) {
+    return { status: 200, payload: fallback };
+  }
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 3000);
+
+  try {
+    const res = await fetchImpl(endpoint, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${apiKey}`,
+      },
+      body: JSON.stringify({
+        model: modelName,
+        temperature: 0,
+        response_format: { type: 'json_object' },
+        messages: [
+          {
+            role: 'system',
+            content:
+              'Return JSON only: {"analogyId":"...","questionId":"..."}. Pick one analogyId and one questionId from the allowed lists. Never invent IDs or explanations.',
+          },
+          {
+            role: 'user',
+            content: JSON.stringify({
+              conceptId,
+              errorCode,
+              allowedAnalogies: validAnalogies.map((a) => a.id),
+              allowedQuestions: validQuestions.map((q) => q.id),
+            }),
+          },
+        ],
+      }),
+      signal: controller.signal,
+    });
+    clearTimeout(timer);
+
+    if (!res.ok) {
+      return { status: 200, payload: fallback };
+    }
+
+    const data = (await res.json()) as {
+      choices?: Array<{ message?: { content?: string } }>;
+    };
+    const rawContent = data?.choices?.[0]?.message?.content;
+    if (typeof rawContent !== 'string') {
+      return { status: 200, payload: fallback };
+    }
+
+    const candidate = modelSelectionSchema.safeParse(JSON.parse(rawContent));
+    if (!candidate.success) {
+      return { status: 200, payload: fallback };
+    }
+
+    const analogyAllowed = validAnalogies.some((a) => a.id === candidate.data.analogyId);
+    const questionAllowed = validQuestions.some((q) => q.id === candidate.data.questionId);
+    if (!analogyAllowed || !questionAllowed) {
+      return { status: 200, payload: fallback };
+    }
+
+    return {
+      status: 200,
+      payload: {
+        analogyId: candidate.data.analogyId,
+        questionId: candidate.data.questionId,
+        source: 'assisted',
+      },
+    };
+  } catch {
+    clearTimeout(timer);
+    return { status: 200, payload: fallback };
+  }
+}

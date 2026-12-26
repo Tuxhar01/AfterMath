@@ -1,0 +1,404 @@
+{
+  "a": [
+    {
+      "month": 1,
+      "label": "12 instalments",
+      "open": 1200000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -200000,
+      "close": 1600000,
+      "remaining": 2200000
+    },
+    {
+      "month": 2,
+      "label": "Pass",
+      "open": 1600000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -120000,
+      "recurring": -200000,
+      "close": 1880000,
+      "remaining": 2000000
+    },
+    {
+      "month": 3,
+      "label": "Verify independently",
+      "open": 1880000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -200000,
+      "close": 2280000,
+      "remaining": 1800000
+    },
+    {
+      "month": 4,
+      "label": "Pay bill",
+      "open": 2280000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -1800000,
+      "recurring": -200000,
+      "close": 880000,
+      "remaining": 1600000
+    },
+    {
+      "month": 5,
+      "label": "Skip",
+      "open": 880000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -200000,
+      "close": 1280000,
+      "remaining": 1400000
+    },
+    {
+      "month": 6,
+      "label": "Decline",
+      "open": 1280000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -200000,
+      "close": 1680000,
+      "remaining": 1200000
+    },
+    {
+      "month": 7,
+      "label": "Standard basket",
+      "open": 1680000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -350000,
+      "close": 1930000,
+      "remaining": 1750000
+    },
+    {
+      "month": 8,
+      "label": "Accept 4000 less 800 travel",
+      "open": 1930000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 320000,
+      "recurring": -350000,
+      "close": 2500000,
+      "remaining": 1400000
+    },
+    {
+      "month": 9,
+      "label": "Skip",
+      "open": 2500000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -350000,
+      "close": 2750000,
+      "remaining": 1050000
+    },
+    {
+      "month": 10,
+      "label": "Early ticket",
+      "open": 2750000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -180000,
+      "recurring": -350000,
+      "close": 2820000,
+      "remaining": 700000
+    },
+    {
+      "month": 11,
+      "label": "Repair",
+      "open": 2820000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -250000,
+      "recurring": -350000,
+      "close": 2820000,
+      "remaining": 350000
+    },
+    {
+      "month": 12,
+      "label": "Stay home",
+      "open": 2820000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -350000,
+      "close": 3070000,
+      "remaining": 0
+    }
+  ],
+  "b": [
+    {
+      "month": 1,
+      "label": "Buy outright",
+      "open": 1200000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -2100000,
+      "recurring": 0,
+      "close": -300000,
+      "remaining": 0
+    },
+    {
+      "month": 2,
+      "label": "Pass",
+      "open": -300000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -120000,
+      "recurring": 0,
+      "close": 180000,
+      "remaining": 0
+    },
+    {
+      "month": 3,
+      "label": "Verify independently",
+      "open": 180000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": 0,
+      "close": 780000,
+      "remaining": 0
+    },
+    {
+      "month": 4,
+      "label": "Pay bill",
+      "open": 780000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -1800000,
+      "recurring": 0,
+      "close": -420000,
+      "remaining": 0
+    },
+    {
+      "month": 5,
+      "label": "Skip",
+      "open": -420000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": 0,
+      "close": 180000,
+      "remaining": 0
+    },
+    {
+      "month": 6,
+      "label": "Decline",
+      "open": 180000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": 0,
+      "close": 780000,
+      "remaining": 0
+    },
+    {
+      "month": 7,
+      "label": "Standard basket",
+      "open": 780000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -150000,
+      "close": 1230000,
+      "remaining": 750000
+    },
+    {
+      "month": 8,
+      "label": "Accept 4000 less 800 travel",
+      "open": 1230000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 320000,
+      "recurring": -150000,
+      "close": 2000000,
+      "remaining": 600000
+    },
+    {
+      "month": 9,
+      "label": "Skip",
+      "open": 2000000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -150000,
+      "close": 2450000,
+      "remaining": 450000
+    },
+    {
+      "month": 10,
+      "label": "Early ticket",
+      "open": 2450000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -180000,
+      "recurring": -150000,
+      "close": 2720000,
+      "remaining": 300000
+    },
+    {
+      "month": 11,
+      "label": "Repair",
+      "open": 2720000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -250000,
+      "recurring": -150000,
+      "close": 2920000,
+      "remaining": 150000
+    },
+    {
+      "month": 12,
+      "label": "Stay home",
+      "open": 2920000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -150000,
+      "close": 3370000,
+      "remaining": 0
+    }
+  ],
+  "c": [
+    {
+      "month": 1,
+      "label": "Keep current",
+      "open": 1200000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": 0,
+      "close": 1800000,
+      "remaining": 0
+    },
+    {
+      "month": 2,
+      "label": "Pass",
+      "open": 1800000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -120000,
+      "recurring": 0,
+      "close": 2280000,
+      "remaining": 0
+    },
+    {
+      "month": 3,
+      "label": "Verify independently",
+      "open": 2280000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": 0,
+      "close": 2880000,
+      "remaining": 0
+    },
+    {
+      "month": 4,
+      "label": "Pay bill",
+      "open": 2880000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -1800000,
+      "recurring": 0,
+      "close": 1680000,
+      "remaining": 0
+    },
+    {
+      "month": 5,
+      "label": "Skip",
+      "open": 1680000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": 0,
+      "close": 2280000,
+      "remaining": 0
+    },
+    {
+      "month": 6,
+      "label": "Decline",
+      "open": 2280000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": 0,
+      "close": 2880000,
+      "remaining": 0
+    },
+    {
+      "month": 7,
+      "label": "Standard basket",
+      "open": 2880000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -150000,
+      "close": 3330000,
+      "remaining": 750000
+    },
+    {
+      "month": 8,
+      "label": "Accept 4000 less 800 travel",
+      "open": 3330000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 320000,
+      "recurring": -150000,
+      "close": 4100000,
+      "remaining": 600000
+    },
+    {
+      "month": 9,
+      "label": "Skip",
+      "open": 4100000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -150000,
+      "close": 4550000,
+      "remaining": 450000
+    },
+    {
+      "month": 10,
+      "label": "Early ticket",
+      "open": 4550000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -180000,
+      "recurring": -150000,
+      "close": 4820000,
+      "remaining": 300000
+    },
+    {
+      "month": 11,
+      "label": "Repair",
+      "open": 4820000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": -250000,
+      "recurring": -150000,
+      "close": 5020000,
+      "remaining": 150000
+    },
+    {
+      "month": 12,
+      "label": "Stay home",
+      "open": 5020000,
+      "income": 3000000,
+      "essentials": -2400000,
+      "net": 0,
+      "recurring": -150000,
+      "close": 5470000,
+      "remaining": 0
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 880 480" role="img" aria-labelledby="grid-title" stroke="#092b25" stroke-linejoin="round" stroke-linecap="round">
+<title id="grid-title">Hourly electricity demand and the 5 kW limit</title>
+<defs>
+<pattern id="grid-dots" width="6" height="6" patternUnits="userSpaceOnUse" stroke="none" fill="#092b25">
+<circle cx="1.5" cy="1.5" r="1.1"/>
+<circle cx="4.5" cy="4.5" r="1.1"/>
+</pattern>
+<pattern id="grid-light" width="6" height="6" patternUnits="userSpaceOnUse" stroke="none" fill="#faf9f0">
+<circle cx="1.5" cy="1.5" r="1.1"/>
+<circle cx="4.5" cy="4.5" r="1.1"/>
+</pattern>
+</defs>
+<circle cx="15" cy="376" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="15" cy="376" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="62" cy="359" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="62" cy="359" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="109" cy="371" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="109" cy="371" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="156" cy="354" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="156" cy="354" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="203" cy="366" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="203" cy="366" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="250" cy="349" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="250" cy="349" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="297" cy="361" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="297" cy="361" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="344" cy="373" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="344" cy="373" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="391" cy="356" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="391" cy="356" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="438" cy="368" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="438" cy="368" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="485" cy="351" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="485" cy="351" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="532" cy="363" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="532" cy="363" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="579" cy="375" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="579" cy="375" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="626" cy="358" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="626" cy="358" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="673" cy="370" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="673" cy="370" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="720" cy="353" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="720" cy="353" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="767" cy="365" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="767" cy="365" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="814" cy="348" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="814" cy="348" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<circle cx="861" cy="360" r="31" fill="#b4d1bf" stroke-width="0"/>
+<circle cx="861" cy="360" r="31" fill="url(#grid-dots)" stroke-width="0"/>
+<rect x="0" y="390" width="880" height="90" rx="0" fill="#faf9f0" stroke-width="0"/>
+<path d="M0 390H880" fill="none" stroke="#092b25" stroke-width="5" />
+<g id="grid-tower" transform="">
+<path d="M51 390L149 37L245 390M76 390L151 158L220 390M48 152L149 118L250 152ZM62 104L149 74L237 104ZM48 152V173M250 152V173M62 104V124M237 104V124M86 260L209 332H85L182 206H113L217 332M101 260H197L120 154L167 106H130L178 154L104 260M122 187H174" fill="none" stroke="#092b25" stroke-width="5" />
+</g>
+<g id="grid-hour-1" transform="">
+<path d="M250 152 Q254 207 310 242V306" fill="none" stroke="#092b25" stroke-width="3" />
+<rect x="285" y="297" width="50" height="9" rx="0" fill="#092b25" stroke-width="0"/>
+<rect x="244" y="323" width="22" height="67" rx="0" fill="url(#grid-dots)" stroke-width="2"/>
+<rect x="263" y="306" width="94" height="84" rx="1" fill="#092b25" stroke-width="2"/>
+<g id="grid-windows-1" transform="">
+<rect x="273" y="317" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="293" y="317" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="313" y="317" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="333" y="317" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+</g>
+<rect x="301" y="368" width="18" height="22" rx="0" fill="#c6fa58" stroke-width="0"/>
+<text  x="310" y="427" text-anchor="middle" fill="#092b25" stroke="none" font-family="monospace" font-size="22" font-weight="700">1 pm</text>
+</g>
+<g id="grid-hour-2" transform="">
+<path d="M237 104 Q401 172 457 207V271" fill="none" stroke="#092b25" stroke-width="3" />
+<rect x="432" y="262" width="50" height="9" rx="0" fill="#092b25" stroke-width="0"/>
+<rect x="391" y="288" width="22" height="102" rx="0" fill="url(#grid-dots)" stroke-width="2"/>
+<rect x="410" y="271" width="94" height="119" rx="1" fill="#092b25" stroke-width="2"/>
+<g id="grid-windows-2" transform="">
+<rect x="420" y="282" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="440" y="282" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="460" y="282" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="480" y="282" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="420" y="315" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="440" y="315" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="460" y="315" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="480" y="315" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="420" y="348" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="440" y="348" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="460" y="348" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="480" y="348" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+</g>
+<rect x="448" y="368" width="18" height="22" rx="0" fill="#c6fa58" stroke-width="0"/>
+<text  x="457" y="427" text-anchor="middle" fill="#092b25" stroke="none" font-family="monospace" font-size="22" font-weight="700">2 pm</text>
+</g>
+<g id="grid-hour-3" transform="">
+<path d="M250 152 Q548 114 604 149V213" fill="none" stroke="#092b25" stroke-width="3" />
+<rect x="579" y="204" width="50" height="9" rx="0" fill="#092b25" stroke-width="0"/>
+<rect x="538" y="230" width="22" height="160" rx="0" fill="url(#grid-dots)" stroke-width="2"/>
+<rect x="557" y="213" width="94" height="177" rx="1" fill="#092b25" stroke-width="2"/>
+<rect x="558" y="213" width="92" height="35" rx="0" fill="#ff7959" stroke-width="0"/>
+<g id="grid-windows-3" transform="">
+<rect x="567" y="224" width="13" height="18" rx="0" fill="#092b25" stroke-width="0"/>
+<rect x="587" y="224" width="13" height="18" rx="0" fill="#092b25" stroke-width="0"/>
+<rect x="607" y="224" width="13" height="18" rx="0" fill="#092b25" stroke-width="0"/>
+<rect x="627" y="224" width="13" height="18" rx="0" fill="#092b25" stroke-width="0"/>
+<rect x="567" y="257" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="587" y="257" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="607" y="257" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="627" y="257" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="567" y="290" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="587" y="290" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="607" y="290" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="627" y="290" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="567" y="323" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="587" y="323" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="607" y="323" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="627" y="323" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+</g>
+<rect x="595" y="368" width="18" height="22" rx="0" fill="#c6fa58" stroke-width="0"/>
+<text  x="604" y="427" text-anchor="middle" fill="#092b25" stroke="none" font-family="monospace" font-size="22" font-weight="700">3 pm</text>
+</g>
+<g id="grid-hour-4" transform="">
+<path d="M237 104 Q695 190 751 225V289" fill="none" stroke="#092b25" stroke-width="3" />
+<rect x="726" y="280" width="50" height="9" rx="0" fill="#092b25" stroke-width="0"/>
+<rect x="685" y="306" width="22" height="84" rx="0" fill="url(#grid-dots)" stroke-width="2"/>
+<rect x="704" y="289" width="94" height="101" rx="1" fill="#092b25" stroke-width="2"/>
+<g id="grid-windows-4" transform="">
+<rect x="714" y="300" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="734" y="300" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="754" y="300" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="774" y="300" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="714" y="333" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="734" y="333" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="754" y="333" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+<rect x="774" y="333" width="13" height="18" rx="0" fill="#c6fa58" stroke-width="0"/>
+</g>
+<rect x="742" y="368" width="18" height="22" rx="0" fill="#c6fa58" stroke-width="0"/>
+<text  x="751" y="427" text-anchor="middle" fill="#092b25" stroke="none" font-family="monospace" font-size="22" font-weight="700">4 pm</text>
+</g>
+<g id="grid-limit" transform="">
+<path d="M22 234H858" fill="none" stroke="#d64d30" stroke-width="4" stroke-dasharray="10 9"/>
+<text  x="773" y="210" text-anchor="middle" fill="#b64028" stroke="none" font-family="monospace" font-size="21" font-weight="700">5 kW limit</text>
+</g>
+</svg>

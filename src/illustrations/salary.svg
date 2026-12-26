@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 880 480" role="img" aria-labelledby="salary-title" stroke="#092b25" stroke-linejoin="round" stroke-linecap="round">
+<title id="salary-title">Twelve monthly payments or one upfront payment</title>
+<defs>
+<pattern id="salary-dots" width="6" height="6" patternUnits="userSpaceOnUse" stroke="none" fill="#092b25">
+<circle cx="1.5" cy="1.5" r="1.1"/>
+<circle cx="4.5" cy="4.5" r="1.1"/>
+</pattern>
+<pattern id="salary-light" width="6" height="6" patternUnits="userSpaceOnUse" stroke="none" fill="#faf9f0">
+<circle cx="1.5" cy="1.5" r="1.1"/>
+<circle cx="4.5" cy="4.5" r="1.1"/>
+</pattern>
+<g id="salary-ticket" transform="">
+<rect x="-46" y="-280" width="92" height="280" rx="4" fill="#faf9f0" stroke-width="3"/>
+<rect x="-36" y="-262" width="72" height="26" rx="0" fill="#ff7959" stroke-width="0"/>
+<rect x="-34" y="-217" width="69" height="7" rx="3" fill="#092b25" stroke-width="0"/>
+<rect x="-34" y="-198" width="47" height="7" rx="3" fill="#35c9b9" stroke-width="0"/>
+<rect x="-34" y="-179" width="69" height="7" rx="3" fill="#092b25" stroke-width="0"/>
+<rect x="-34" y="-160" width="47" height="7" rx="3" fill="#35c9b9" stroke-width="0"/>
+<rect x="-34" y="-141" width="69" height="7" rx="3" fill="#092b25" stroke-width="0"/>
+<rect x="-38" y="-95" width="76" height="83" rx="0" fill="url(#salary-dots)" stroke-width="0"/>
+</g>
+</defs>
+<g id="salary-stubs" transform="">
+<g id="salary-stub-1" transform="translate(335 356) rotate(-83)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+<g id="salary-stub-2" transform="translate(335 356) rotate(-76)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+<g id="salary-stub-3" transform="translate(335 356) rotate(-69)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+<g id="salary-stub-4" transform="translate(335 356) rotate(-62)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+<g id="salary-stub-5" transform="translate(335 356) rotate(-55)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+<g id="salary-stub-6" transform="translate(335 356) rotate(-48)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+<g id="salary-stub-7" transform="translate(335 356) rotate(-41)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+<g id="salary-stub-8" transform="translate(335 356) rotate(-34)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+<g id="salary-stub-9" transform="translate(335 356) rotate(-27)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+<g id="salary-stub-10" transform="translate(335 356) rotate(-20)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+<g id="salary-stub-11" transform="translate(335 356) rotate(-13)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+<g id="salary-stub-12" transform="translate(335 356) rotate(-6)">
+<use xlink:href="#salary-ticket" x="0" y="0"/>
+</g>
+</g>
+<g id="salary-phone" transform="">
+<rect x="318" y="47" width="217" height="340" rx="30" fill="url(#salary-dots)" stroke-width="0"/>
+<rect x="307" y="36" width="217" height="340" rx="30" fill="#092b25" stroke-width="0"/>
+<rect x="324" y="86" width="183" height="241" rx="4" fill="#faf9f0" stroke-width="0"/>
+<path d="M413 86H507V180Z" fill="url(#salary-dots)" stroke="#092b25" stroke-width="0" />
+<rect x="390" y="58" width="52" height="6" rx="3" fill="#faf9f0" stroke-width="0"/>
+<circle cx="415" cy="352" r="14" fill="#c6fa58" stroke-width="0"/>
+<g id="salary-coin" transform="">
+<circle cx="415" cy="202" r="60" fill="#c6fa58" stroke-width="0"/>
+<path d="M392 173H439M392 188H439M399 173C438 173 433 205 394 205L424 235" fill="none" stroke="#092b25" stroke-width="8" />
+</g>
+</g>
+<g id="salary-upfront" transform="">
+<path d="M618 355L668 64H819L766 355Z" fill="url(#salary-dots)" stroke="#092b25" stroke-width="0" />
+<g transform="translate(649 49) skewX(-10)">
+<path d="M0 0q13 20 26 0q13 20 26 0q13 20 26 0q13 20 26 0q13 20 26 0q13 20 26 0V300q-13 -20 -26 0q-13 -20 -26 0q-13 -20 -26 0q-13 -20 -26 0q-13 -20 -26 0q-13 -20 -26 0Z" fill="#faf9f0" stroke="#092b25" stroke-width="3" />
+<rect x="19" y="36" width="118" height="31" rx="0" fill="#ff7959" stroke-width="0"/>
+<rect x="20" y="96" width="116" height="10" rx="5" fill="#35c9b9" stroke-width="0"/>
+<rect x="20" y="127" width="97" height="10" rx="5" fill="#35c9b9" stroke-width="0"/>
+<rect x="20" y="158" width="78" height="10" rx="5" fill="#35c9b9" stroke-width="0"/>
+<path d="M2 218H154" fill="none" stroke="#092b25" stroke-width="3" stroke-dasharray="10 9"/>
+</g>
+</g>
+<g id="salary-labels" transform="">
+<rect x="145" y="406" width="202" height="52" rx="10" fill="#c6fa58" stroke-width="0"/>
+<text  x="246" y="441" text-anchor="middle" fill="#092b25" stroke="none" font-family="Georgia,serif" font-size="29" font-weight="700">₹2,000 × 12</text>
+<rect x="551" y="406" width="234" height="52" rx="10" fill="#c6fa58" stroke-width="0"/>
+<text  x="668" y="441" text-anchor="middle" fill="#092b25" stroke="none" font-family="Georgia,serif" font-size="29" font-weight="700">₹21,000 once</text>
+</g>
+</svg>

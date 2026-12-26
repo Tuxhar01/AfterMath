@@ -1,0 +1,28 @@
+{
+  "name": "Aftermath",
+  "short_name": "Aftermath",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#092B25",
+  "background_color": "#F8F8F3",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
