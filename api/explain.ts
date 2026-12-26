@@ -1,5 +1,15 @@
 import { z } from 'zod';
-import { APPROVED_ANALOGIES, APPROVED_QUESTIONS } from '../src/content/explanations';
+
+// Self-contained allowlist matching src/content/explanations.ts so Vercel Node ESM
+// serverless runtime never fails on cross-directory extensionless imports.
+const ALLOWED_EXPLANATIONS: Record<string, { analogies: readonly string[]; questions: readonly string[] }> = {
+  equal_horizon_total: { analogies: ['ana_eq_1', 'ana_eq_2'], questions: ['q_eq_1', 'q_eq_2'] },
+  timing_minimum: { analogies: ['ana_tim_1', 'ana_tim_2'], questions: ['q_tim_1', 'q_tim_2'] },
+  stock_flow: { analogies: ['ana_water_1', 'ana_water_2'], questions: ['q_water_1', 'q_water_2'] },
+  base_rate: { analogies: ['ana_news_1', 'ana_news_2'], questions: ['q_news_1', 'q_news_2'] },
+  contribution_margin: { analogies: ['ana_biz_1', 'ana_biz_2'], questions: ['q_biz_1', 'q_biz_2'] },
+  peak_vs_total: { analogies: ['ana_grid_1', 'ana_grid_2'], questions: ['q_grid_1', 'q_grid_2'] },
+};
 
 const explainRequestSchema = z
   .object({
@@ -39,13 +49,10 @@ function checkRateLimit(clientKey: string, limit = 30, windowMs = 60_000): boole
 }
 
 export function selectAuthoredById(conceptId: string): ExplainResponsePayload {
-  const analogy =
-    APPROVED_ANALOGIES.find((a) => a.conceptId === conceptId) ?? APPROVED_ANALOGIES[0]!;
-  const question =
-    APPROVED_QUESTIONS.find((q) => q.conceptId === conceptId) ?? APPROVED_QUESTIONS[0]!;
+  const entry = ALLOWED_EXPLANATIONS[conceptId] ?? ALLOWED_EXPLANATIONS.equal_horizon_total!;
   return {
-    analogyId: analogy.id,
-    questionId: question.id,
+    analogyId: entry.analogies[0]!,
+    questionId: entry.questions[0]!,
     source: 'authored',
   };
 }
@@ -91,11 +98,12 @@ export async function handleExplainRequest(
     return { status: 200, payload: fallback };
   }
 
-  const validAnalogies = APPROVED_ANALOGIES.filter((a) => a.conceptId === conceptId);
-  const validQuestions = APPROVED_QUESTIONS.filter((q) => q.conceptId === conceptId);
-  if (validAnalogies.length === 0 || validQuestions.length === 0) {
+  const entry = ALLOWED_EXPLANATIONS[conceptId];
+  if (!entry || entry.analogies.length === 0 || entry.questions.length === 0) {
     return { status: 200, payload: fallback };
   }
+  const validAnalogies = entry.analogies;
+  const validQuestions = entry.questions;
 
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 3000);
@@ -122,8 +130,8 @@ export async function handleExplainRequest(
             content: JSON.stringify({
               conceptId,
               errorCode,
-              allowedAnalogies: validAnalogies.map((a) => a.id),
-              allowedQuestions: validQuestions.map((q) => q.id),
+              allowedAnalogies: validAnalogies,
+              allowedQuestions: validQuestions,
             }),
           },
         ],
@@ -149,8 +157,8 @@ export async function handleExplainRequest(
       return { status: 200, payload: fallback };
     }
 
-    const analogyAllowed = validAnalogies.some((a) => a.id === candidate.data.analogyId);
-    const questionAllowed = validQuestions.some((q) => q.id === candidate.data.questionId);
+    const analogyAllowed = validAnalogies.includes(candidate.data.analogyId);
+    const questionAllowed = validQuestions.includes(candidate.data.questionId);
     if (!analogyAllowed || !questionAllowed) {
       return { status: 200, payload: fallback };
     }
