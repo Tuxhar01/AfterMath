@@ -637,31 +637,31 @@ export const SALARY_ITEMS: AssessmentItem[] = [
     worked: '50 − 39 = 11 (minimum), then 11 + 20 = 31.',
     form: 'B',
   },
-  // Form B · Applied Challenge (Theatre from Curriculum.md)
+  // Form B · Applied Challenge (Theatre from Curriculum.md — distinct quantities from Form A)
   {
     id: asItemId('sal-b-app-1'),
     lab: 'salary',
     concept: 'timing_minimum',
     conceptLabel: 'Applied constraint check',
     prompt:
-      'A theatre has 30 costumes. A touring group can borrow 24 today and return them Friday (Plan A), or borrow 12 today and 12 after Thursday’s show (Plan B). The show needs 10 costumes on Thursday. Which plan keeps the show possible?',
+      'A theatre has 40 costumes. A touring group can borrow 32 today and return them Friday (Plan A), or borrow 16 today and 16 after Thursday’s show (Plan B). The show needs 14 costumes on Thursday. Which plan keeps the show possible?',
     unit: '',
-    options: ['Plan B (12 today, 12 after Thursday)', 'Plan A (24 today)', 'Both plans work', 'Neither plan works'],
-    key: 'Plan B (12 today, 12 after Thursday)',
+    options: ['Plan B (16 today, 16 after Thursday)', 'Plan A (32 today)', 'Both plans work', 'Neither plan works'],
+    key: 'Plan B (16 today, 16 after Thursday)',
     reasons: {
-      r_constraint: 'Plan B leaves 18 costumes on Thursday (≥10 needed); Plan A leaves only 6.',
-      r_same_total: 'Both lend 24 costumes overall so they are equivalent.',
-      r_start_only: '30 costumes exceed 10 so either plan works.',
+      r_constraint: 'Plan B leaves 24 costumes on Thursday (≥14 needed); Plan A leaves only 8.',
+      r_same_total: 'Both lend 32 costumes overall so they are equivalent.',
+      r_start_only: '40 costumes exceed 14 so either plan works.',
     },
     correctReason: 'r_constraint',
     misconceptionByReason: {
       r_same_total: 'final_not_min',
       r_start_only: 'single_period',
     },
-    worked: 'Plan B leaves 30 − 12 = 18 on Thursday, enough for the show’s 10. Plan A leaves only 6. Both lend 24 overall.',
+    worked: 'Plan B leaves 40 − 16 = 24 on Thursday, enough for the show’s 14. Plan A leaves only 8. Both lend 32 overall.',
     form: 'B',
     isApplied: true,
-    constraintSummary: 'Timing matters even when the total lent (24) is identical.',
+    constraintSummary: 'Timing matters even when the total lent (32) is identical.',
   },
   // Form C (Delayed check)
   {
@@ -750,21 +750,21 @@ export const SALARY_ITEMS: AssessmentItem[] = [
     concept: 'timing_minimum',
     conceptLabel: 'Applied constraint check',
     prompt:
-      'A sports room has 30 kits. A club can borrow 24 today (returned Friday) or 12 today and 12 after Thursday’s match. Thursday’s match needs 10 kits. Which plan keeps the match possible?',
+      'A sports room has 28 kits. A club can borrow 22 today (returned Friday) or 11 today and 11 after Thursday’s match. Thursday’s match needs 9 kits. Which plan keeps the match possible?',
     unit: '',
-    options: ['12 today, 12 after Thursday', '24 today', 'Both plans work', 'Neither plan works'],
-    key: '12 today, 12 after Thursday',
+    options: ['11 today, 11 after Thursday', '22 today', 'Both plans work', 'Neither plan works'],
+    key: '11 today, 11 after Thursday',
     reasons: {
-      r_constraint: '12 today leaves 18 kits on Thursday (enough for 10); 24 today leaves only 6.',
-      r_same_total: 'Both lend 24 kits total.',
-      r_start_only: '30 is greater than 10.',
+      r_constraint: '11 today leaves 17 kits on Thursday (enough for 9); 22 today leaves only 6.',
+      r_same_total: 'Both lend 22 kits total.',
+      r_start_only: '28 is greater than 9.',
     },
     correctReason: 'r_constraint',
     misconceptionByReason: { r_same_total: 'final_not_min', r_start_only: 'single_period' },
-    worked: '30 − 12 = 18 ≥ 10 on Thursday.',
+    worked: '28 − 11 = 17 ≥ 9 on Thursday; 28 − 22 = 6 (< 9).',
     form: 'C',
     isApplied: true,
-    constraintSummary: 'Both lend 24 kits overall, yet timing determines whether Thursday’s match runs.',
+    constraintSummary: 'Both lend 22 kits overall, yet timing determines whether Thursday’s match runs.',
   },
 ];
 
