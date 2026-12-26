@@ -2,6 +2,8 @@
 
 > **What if you chose *differently*?**
 > An interactive consequence and counterfactual reasoning lab built for **ConstructEd 2026**.
+>
+> **Live Demo:** https://aftermath-three.vercel.app · **Guided Demo:** https://aftermath-three.vercel.app/demo · **Repository:** https://github.com/Tuxhar01/AfterMath
 
 ![Aftermath desktop hero](docs/images/hero-desktop.png)
 

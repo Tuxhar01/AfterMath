@@ -168,3 +168,46 @@ export async function handleExplainRequest(
     return { status: 200, payload: fallback };
   }
 }
+
+interface ServerlessReq {
+  method?: string;
+  body?: unknown;
+  headers?: Record<string, string | string[] | undefined>;
+}
+
+interface ServerlessRes {
+  status: (code: number) => ServerlessRes;
+  json: (payload: unknown) => unknown;
+  setHeader?: (name: string, value: string) => void;
+}
+
+/**
+ * Vercel Serverless Function entrypoint for POST /api/explain.
+ * - Rejects non-POST methods with 405
+ * - Rejects malformed JSON with 400
+ * - Returns structured 200 authored fallback when EXPLAIN_ENABLED=false
+ */
+export default async function handler(req: ServerlessReq, res: ServerlessRes) {
+  res.setHeader?.('Cache-Control', 'no-store');
+  if (req.method !== 'POST') {
+    res.setHeader?.('Allow', 'POST');
+    return res.status(405).json({ error: 'Method not allowed' });
+  }
+
+  let body: unknown = req.body;
+  if (typeof body === 'string') {
+    try {
+      body = JSON.parse(body);
+    } catch {
+      return res.status(400).json({ error: 'Malformed JSON body' });
+    }
+  }
+
+  const fwd = req.headers?.['x-forwarded-for'];
+  const clientKey = Array.isArray(fwd)
+    ? (fwd[0] ?? 'unknown')
+    : (typeof fwd === 'string' ? fwd.split(',')[0]?.trim() || 'unknown' : 'unknown');
+
+  const result = await handleExplainRequest(body, clientKey);
+  return res.status(result.status).json(result.payload);
+}
